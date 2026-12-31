@@ -1,4 +1,4 @@
-# Microsoft Excel
+# Microsoft Excel Assignment 1
 ## Data Exploration
 - Used SUM, COUNT, AVERAGE, MIN, and MAX functions on the dataset.
 - Used the IF function to categorize the products into Higher Price and Standard Price.
